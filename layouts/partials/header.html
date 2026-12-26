@@ -1,0 +1,24 @@
+<a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="{{ "/" | relURL }}" aria-label="Surgehall Athletic Club home">
+        <svg viewBox="0 0 52 34" aria-hidden="true"><path class="logo-plate" d="M9 0h43l-9 34H0z"/><path class="logo-beat" d="M5 19h11l4-9 5 16 5-12 3 5h12"/></svg>
+        <span>Surgehall</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span></span></button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="{{ "/" | relURL }}"{{- if eq .RelPermalink ("/" | relURL) }} aria-current="page"{{- end }}>Home</a></li>
+          <li><a href="{{ "/" | relURL }}#schedule">Schedule</a></li>
+          <li><a href="{{ "pricing/" | relURL }}"{{- if eq .RelPermalink ("pricing/" | relURL) }} aria-current="page"{{- end }}>Pricing</a></li>
+          <li><a href="{{ "about/" | relURL }}"{{- if eq .RelPermalink ("about/" | relURL) }} aria-current="page"{{- end }}>About</a></li>
+          <li><a href="{{ "blog/" | relURL }}"{{- if eq .RelPermalink ("blog/" | relURL) }} aria-current="page"{{- end }}>Blog</a></li>
+          <li><a href="{{ "contact/" | relURL }}"{{- if eq .RelPermalink ("contact/" | relURL) }} aria-current="page"{{- end }}>Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn--sm" href="{{ "contact/" | relURL }}">Free class</a>
+      </div>
+    </div>
+  </header>
